@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Döner Club – Premium Cooked & Cut Döner Meat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root{--brand:#c72c2c;--text:#222;--bg:#fffaf7}
+    *{box-sizing:border-box;font-family:system-ui,Arial,sans-serif;margin:0;padding:0}
+    body{background:var(--bg);color:var(--text);line-height:1.55}
+    header{padding:2rem 1rem;text-align:center}
+    h1{font-size:2.2rem;color:var(--brand)}
+    .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2rem;padding:2rem 1rem}
+    .hero img{max-width:450px;width:100%;border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+    .copy{max-width:520px}
+    .copy h2{margin-bottom:.8rem;font-size:1.5rem}
+    .copy ul{list-style:none;margin:1rem 0}
+    .copy li:before{content:"✔ ";color:var(--brand);margin-right:.4rem}
+    .price-table{width:100%;max-width:600px;margin:2rem auto;border-collapse:collapse}
+    .price-table th,.price-table td{border:1px solid #ddd;padding:.6rem;text-align:center}
+    .price-table th{background:var(--brand);color:#fff}
+    form{max-width:600px;margin:2rem auto;padding:1.5rem;border:1px solid #ddd;border-radius:8px;background:#fff}
+    input,button{width:100%;padding:.7rem;margin:.4rem 0;border:1px solid #ccc;border-radius:4px}
+    button{background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem}
+    button:hover{filter:brightness(1.1)}
+    footer{text-align:center;padding:2rem 1rem;font-size:.85rem;color:#666}
+  </style>
+</head>
+<body>
+<header>
+  <h1>THE DÖNER CLUB</h1>
+  <p>Premium cooked döner – heat, serve, profit.</p>
+</header>
+
+<section class="hero">
+  <img src="product-shot.jpg" alt="The Döner Club frozen döner slices">
+  <div class="copy">
+    <h2>Halal-certified • 6-month shelf life • Biodegradable box</h2>
+    <ul>
+      <li>2.27 kg (5 lb)</li>
+      <li>Min order: 10 × 2.27 kg</li>
+      <li>UK & EU chilled delivery</li>
+      <li>From £5.10/kg delivered (volume based pricing available)</li>
+      <li>Free sample available</li>
+    </ul>
+  </div>
+</section>
+
+<form name="quote" netlify>
+  <h3>Request a wholesale quote</h3>
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="text" name="company" placeholder="Company Name" required>
+  <input type="email" name="email" placeholder="Email" required>
+  <input type="tel" name="phone" placeholder="Phone">
+  <input type="number" name="qty" placeholder="Approx. kg per month" min="15" required>
+  <textarea name="message" placeholder="Anything else? (optional)" rows="3"></textarea>
+  <button type="submit">Send quote request</button>
+</form>
+
+<footer>
+  The Döner Club is a premium brand of C&G Meat Products Ltd.<br>
+  Company Reg. 11974093 | VAT 331029053<br>
+  <a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a>
+</footer>
+</body>
+</html>
